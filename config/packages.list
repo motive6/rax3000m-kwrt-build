@@ -2,13 +2,9 @@ bash
 curl
 automount
 luci-app-diskman
-luci-app-nlbwmon
 luci-app-wrtbwmon
-luci-app-fwlive
-luci-app-natmap
 luci-app-socat
 luci-app-openvpn-plus
-luci-app-guest-wifi
 luci-app-partexp
 luci-app-arpbind
 luci-app-timedreboot

@@ -14,15 +14,15 @@ env:
   IMAGEBUILDER_SHA256: 4501d4f8844fc1e941d603cb2286963f44188e633b8884a6192ac19c767656df
   PROFILE: cmcc_rax3000m-nand
   PACKAGES: >-
-    bash curl automount luci-app-diskman luci-app-nlbwmon
-    luci-app-wrtbwmon luci-app-fwlive luci-app-natmap luci-app-socat
-    luci-app-openvpn-plus luci-app-guest-wifi luci-app-partexp
+    bash curl automount luci-app-diskman luci-app-wrtbwmon luci-app-socat
+    luci-app-openvpn-plus luci-app-partexp
     luci-app-arpbind luci-app-timedreboot luci-app-ssr-plus
     luci-app-openclash ip-full jsonfilter ruby ruby-yaml kmod-tun unzip
     kmod-nft-core kmod-nft-nat kmod-nft-tproxy nftables-json
     kmod-usb-storage kmod-usb-storage-extras kmod-fs-ext4
     kmod-fs-exfat kmod-fs-ntfs3 exfat-mkfs exfat-fsck smartmontools smartd
-    -luci-app-wizard
+    -luci-app-wizard -luci-app-fan -luci-app-nlbwmon -luci-app-fwlive
+    -luci-app-natmap -luci-app-guest-wifi
 
 jobs:
   build:
