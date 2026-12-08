@@ -22,6 +22,7 @@ env:
     kmod-nft-core kmod-nft-nat kmod-nft-tproxy nftables-json
     kmod-usb-storage kmod-usb-storage-extras kmod-fs-ext4
     kmod-fs-exfat kmod-fs-ntfs3 exfat-mkfs exfat-fsck smartmontools smartd
+    -luci-app-wizard
 
 jobs:
   build:
