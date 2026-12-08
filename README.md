@@ -7,6 +7,7 @@ Private reproducible ImageBuilder project for:
 - Source builder: Kwrt 25.12 ImageBuilder
 - OpenClash: local `luci-app-openclash_1.0.0-1_all.ipk`
 - Kernel: ARM64 Mihomo Ninja UPX build
+- OpenVPN: OpenVPN Plus server/client with OpenSSL and DCO dependencies
 
 The build produces a sysupgrade image and does not include or modify
 bootloader/preloader/FIP images.

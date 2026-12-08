@@ -5,6 +5,11 @@ luci-app-diskman
 luci-app-wrtbwmon
 luci-app-socat
 luci-app-openvpn-plus
+openvpn-openssl
+kmod-ovpn-backports
+kmod-udptunnel4
+kmod-udptunnel6
+kmod-crypto-chacha20poly1305
 luci-app-partexp
 luci-app-arpbind
 luci-app-timedreboot
@@ -29,3 +34,5 @@ exfat-mkfs
 exfat-fsck
 smartmontools
 smartd
+# Excluded from the Kwrt profile: Quickstart, Adblock, RAID, QuickActions,
+# nlbwmon, FWLive, NATMap, Guest Wi-Fi and the setup wizard.

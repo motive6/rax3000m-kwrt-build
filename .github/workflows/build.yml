@@ -15,14 +15,18 @@ env:
   PROFILE: cmcc_rax3000m-nand
   PACKAGES: >-
     bash curl automount luci-app-diskman luci-app-wrtbwmon luci-app-socat
-    luci-app-openvpn-plus luci-app-partexp
+    luci-app-openvpn-plus openvpn-openssl kmod-ovpn-backports
+    kmod-udptunnel4 kmod-udptunnel6 kmod-crypto-chacha20poly1305
+    luci-app-partexp
     luci-app-arpbind luci-app-timedreboot luci-app-ssr-plus
     luci-app-openclash ip-full jsonfilter ruby ruby-yaml kmod-tun unzip
     kmod-nft-core kmod-nft-nat kmod-nft-tproxy nftables-json
     kmod-usb-storage kmod-usb-storage-extras kmod-fs-ext4
     kmod-fs-exfat kmod-fs-ntfs3 exfat-mkfs exfat-fsck smartmontools smartd
     -luci-app-wizard -luci-app-fan -luci-app-nlbwmon -luci-app-fwlive
-    -luci-app-natmap -luci-app-guest-wifi
+    -luci-app-natmap -luci-app-guest-wifi -luci-app-quickstart -quickstart
+    -luci-app-adblock -adblock -luci-app-quickactions -luci-app-raid
+    -mdadm -kmod-md-raid0 -kmod-md-raid1 -kmod-md-raid10
 
 jobs:
   build:
